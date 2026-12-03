@@ -24,7 +24,7 @@ Nama kategori pada `products` memiliki variasi penulisan (huruf besar/kecil dan 
 ### Query 1: Performa Kategori Produk (`delivered`)
 - **Tujuan:** Mengukur total unit terjual, nilai penjualan, dan rata-rata rating per kategori khusus pesanan berstatus `delivered`.
 - **File Query:** Lihat bagian `1. PERFORMA KATEGORI PRODUK (DELIVERED)` di `queries/analysis_queries.sql`.
-- **Visualisasi Hasil:** `![Hasil Query 1](images/query1_performa_kategori_delivered.png)'
+- **Visualisasi Hasil:** `![Hasil Query 1] (images/query1_performa_kategori_delivered.png)'
 - **Insight & Rekomendasi:**
   - **Jaket** menjadi kategori paling unggul pada pesanan terkirim dengan **603 unit** dan total penjualan **Rp132.757.000**, sekaligus mencatat rata-rata rating tertinggi (**4,05**).
   - **Kemeja** berada di posisi kedua pendapatan (**Rp128.373.000** dari **487 unit**), namun memiliki rata-rata rating terendah di antara semua kategori (**3,95**), diikuti **Kaos / T-shirt** (**3,99** dari **542 unit** dan **Rp122.368.000**).
