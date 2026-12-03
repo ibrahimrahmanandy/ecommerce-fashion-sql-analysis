@@ -4,11 +4,13 @@
 Proyek ini menganalisis data operasional *e-commerce* fashion menggunakan SQL untuk menjawab kebutuhan tim manajemen, *buying*, gudang, serta *customer experience & product quality*. Seluruh *query* tersimpan rapi di [`queries/analysis_queries.sql`](queries/analysis_queries.sql).
 
 ## 2. Struktur Dataset
-Dataset terdiri dari tabel relasional utama yang saling terhubung pada siklus transaksi:
+Dataset latihan *e-commerce* fashion ini berasal dari platform latihan data **[Ngulik Data](https://ngulikdata.com/)** dan terdiri dari tabel relasional utama yang saling terhubung pada siklus transaksi:
 - `orders`: Data pesanan pelanggan dan status pemrosesan (`order_id`, `customer_id`, `order_status`).
 - `order_items`: Detail item terjual, jumlah unit (`quantity`), dan nilai transaksi (`subtotal_idr`).
 - `products`: Katalog produk, kategori (`category`), nama produk (`name`), dan sisa stok (`stock`).
 - `reviews`: Ulasan dan skor rating pelanggan (`review_id`, `order_id`, `product_id`, `rating`).
+
+*(Catatan: kolom yang dicantumkan di atas adalah atribut utama yang digunakan dalam analisis; setiap tabel dapat memiliki kolom tambahan lain pada dataset aslinya.)*
 
 ## 3. Data Cleaning & Standarisasi Kategori
 Nama kategori pada `products` memiliki variasi penulisan (huruf besar/kecil dan istilah campur bahasa Indonesia/Inggris). Seluruh *query* kategori menstandarisasi nilai dengan `LOWER()` dan `CASE WHEN` ke label yang seragam:
